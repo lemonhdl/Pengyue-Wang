@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pengyue Wang · Sun Yat-sen University</title>
+<meta name="description" content="Pengyue Wang at Sun Yat-sen University. Research on robot learning, dynamic manipulation and cyclic tasks.">
+<link rel="icon" href="Pengyue-Wang.jpg">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fff;--text:#18232c;--muted:#526473;--link:#176687;--line:#dbe3e9;--card:#fff}
+:root.dark{color-scheme:dark;--bg:#101419;--text:#eff7fc;--muted:#bac9d3;--link:#89d5fa;--line:#35424e;--card:#171e25}
+body{margin:auto;color:var(--text);background-color:var(--bg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,footer,nav,.contact,.actions{display:flex;align-items:center;gap:22px}
+header,footer{max-width:1200px;width:92%;margin:auto;justify-content:space-between}
+header{height:76px;font-size:15px;font-weight:500}
+.brand{font-weight:650;font-size:20px;letter-spacing:-.6px}
+a,button{color:inherit;text-decoration:none}
+a:hover,button:hover{color:var(--link)}
+button{font:inherit;cursor:pointer;border:0;background:none;padding:0}
+button, .contact a{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#theme{width:36px}
+.dark .moon,html:not(.dark) .sun,html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}
+main{width:min(850px,90%);margin:14px auto 64px}
+.hero{text-align:center}
+.portrait{display:block;width:202px;aspect-ratio:1;margin:auto;overflow:hidden;border-radius:50%;border:4px solid var(--bg);box-shadow:0 0 0 1px #8198a74a,0 6px 20px #30577514}
+.portrait img{width:100%;height:100%;object-fit:cover;transform:scale(1.72);transform-origin:52% 49%;transition:transform .3s}
+.portrait:hover img{transform:scale(1.8)}
+h1{font-size:32px;letter-spacing:-1px;margin:21px 0 4px;line-height:1.3}
+.contact{justify-content:center;flex-wrap:wrap;row-gap:0;color:var(--muted);font-size:14px}
+section{margin-top:32px;scroll-margin-top:24px}
+h2{font-size:23px;letter-spacing:-.55px;margin:0 0 10px}
+p{margin:6px 0}
+p a,li a{color:var(--link);font-weight:550}
+p a:hover,li a:hover{text-decoration:underline}
+ul{padding:0;margin:0;list-style:none}
+li{display:flex;gap:20px;padding:4px 0}
+time{color:var(--muted);min-width:76px;font-size:14px;line-height:1.9;font-variant-numeric:tabular-nums}
+article{display:grid;grid-template-columns:34% 1fr;align-items:center;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);margin:15px 0;transition:box-shadow .2s}
+article:hover{box-shadow:0 5px 18px #26425d12}
+.figure{background:#101921;display:block;align-self:stretch;position:relative}
+.figure img{display:block;width:100%;height:100%;position:absolute;object-fit:cover}
+#dynamic .figure{background:#fff}
+#dynamic img{object-fit:contain}
+.info{padding:18px 20px;color:var(--muted);font-size:14px;line-height:1.5}
+h3{margin:0;font-size:18px;line-height:1.32;letter-spacing:-.3px}
+h3,strong{color:var(--text)}
+.actions{gap:8px;margin-top:12px}
+.actions a{padding:5px 12px;border:1px solid var(--line);border-radius:8px;color:var(--text)}
+.actions a:hover{border-color:var(--link);color:var(--link)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:720px){
+header{height:62px;gap:4px}.brand{font-size:16px}nav{gap:12px;font-size:14px}
+nav a:not(:last-of-type){display:none}
+.portrait{width:164px}h1{font-size:28px}
+article{display:block}.figure img{position:static;height:auto}.info{padding:16px}li{gap:10px}time{min-width:69px}
+.contact{gap:0 14px}section{margin-top:24px}
+}
+@media(max-width:370px){nav a{display:none}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top">Pengyue Wang</a>
+<nav>
+<a href="#about"><span lang="en">About</span><span lang="zh">关于我</span></a>
+<a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a>
+<a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
+<button id="lang" aria-label="Switch language / 切换语言">中文</button>
+<button id="theme" aria-label="Dark mode / 深色模式">
+<svg viewBox="0 0 24 24" class="moon"><path d="M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z"/></svg>
+<svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
+</button>
+</nav>
+</header>
+<main>
+<div class="hero">
+<a class="portrait" href="Pengyue-Wang.jpg"><img src="Pengyue-Wang.jpg" alt="Pengyue Wang"></a>
+<h1>Pengyue Wang</h1>
+<div class="contact">
+<a href="mailto:wangpy53@mail2.sysu.edu.cn"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>wangpy53@mail2.sysu.edu.cn</a>
+<a href="https://github.com/lemonhdl"><svg viewBox="0 0 24 24"><path d="M9 21v-3c-4 1-4-2-6-2m12 5v-3c0-1 0-2-1-2 4-1 6-2 6-7 0-1-.5-2-1.5-3 .5-1 .5-2 0-3-1 0-2 .4-3.5 1a12 12 0 0 0-6 0C7.5 3.4 6.5 3 5.5 3c-.5 1-.5 2 0 3C4.5 7 4 8 4 9c0 5 2 6 6 7-1 0-1 1-1 2"/></svg>GitHub</a>
+</div>
+</div>
+<section id="about">
+<h2 lang="en">About</h2><h2 lang="zh">关于我</h2>
+<p lang="en">I’m an undergraduate majoring in Computer Science and Technology at <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>. I conduct research at the <a href="https://www.isee-ai.cn/">iSEE Lab</a> under the supervision of <a href="https://www.isee-ai.cn/~zhwshi/">Prof. Wei-Shi Zheng</a>.</p>
+<p lang="en">My research interests include dexterous manipulation, data scaling for robot learning, and generalist policy learning.</p>
+<p lang="zh">我是<a href="https://www.sysu.edu.cn/">中山大学</a>计算机科学与技术专业的本科生，目前在 <a href="https://www.isee-ai.cn/">iSEE 实验室</a>开展研究，师从<a href="https://www.isee-ai.cn/~zhwshi/">郑伟诗教授</a>。</p>
+<p lang="zh">我的研究兴趣包括灵巧操作、机器人学习中的数据规模扩展和通用策略学习。</p>
+</section>
+<section id="news">
+<h2 lang="en">News</h2><h2 lang="zh">动态</h2>
+<ul>
+<li><time datetime="2026-12">2026.12</time><div><a href="#dynamic">DynamicManip</a> <span lang="en">was accepted at ICLR 2027.</span><span lang="zh">被 ICLR 2027 录用。</span></div></li>
+<li><time datetime="2026-04">2026.04</time><div><a href="#cycle">CycleManip</a> <span lang="en">was selected as a Highlight at CVPR 2026.</span><span lang="zh">入选 CVPR 2026 Highlight。</span></div></li>
+</ul>
+</section>
+<section id="publications">
+<h2 lang="en">Publications</h2><h2 lang="zh">论文</h2>
+<article id="dynamic">
+<a class="figure" href="dynamic.webp"><img src="dynamic.webp" width="1600" height="827" alt="DynamicManip overview showing static data collection, dynamic data augmentation, policy training and robot execution"></a>
+<div class="info">
+<h3><a href="https://liaohr9.github.io/DynamicManip/">DynamicManip: Enabling Dynamic Manipulation from a Single Static Demonstration</a></h3>
+<p>Haoran Liao*, <strong>Pengyue Wang*</strong>, Shuoyu Chen*, Kehan Cheng, Xuhang Chen, Yuhao Lin, Mu Lin, Zhizhao Liang, Xiaoyi Fan, Chengyi Xing, Dan Niu, Yi-Lin Wei, Wei-Shi Zheng</p>
+<i>ICLR 2027</i>
+<div class="actions"><a href="https://arxiv.org/abs/2608.01452">Paper</a><a href="https://liaohr9.github.io/DynamicManip/">Project</a><a href="https://github.com/liaohr9/DynamicManip">Code</a></div>
+</div>
+</article>
+<article id="cycle">
+<a class="figure" href="cycle.png"><img src="cycle.png" alt="CycleManip robot demonstrations of repeated actions"></a>
+<div class="info">
+<h3><a href="https://isee-laboratory.github.io/CycleManip/">CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding</a></h3>
+<p>Yi-Lin Wei*, Haoran Liao*, Yuhao Lin, <strong>Pengyue Wang</strong>, Zhizhao Liang, Guiliang Liu, Wei-Shi Zheng</p>
+<i>CVPR 2026</i> · <strong>Highlight</strong>
+<div class="actions"><a href="https://arxiv.org/abs/2512.01022">Paper</a><a href="https://isee-laboratory.github.io/CycleManip/">Project</a><a href="https://github.com/iSEE-Laboratory/CycleManip">Code</a></div>
+</div>
+</article>
+<small lang="en">* Equal contribution</small><small lang="zh">* 共同一作</small>
+</section>
+</main>
+<footer>© 2026 Pengyue Wang<a href="#top"><span lang="en">Back to top ↑</span><span lang="zh">回到顶部 ↑</span></a></footer>
+<script>
+const root=document.documentElement
+const theme=document.querySelector('#theme')
+const language=document.querySelector('#lang')
+function apply(dark,lang){
+  root.classList.toggle('dark',dark)
+  theme.setAttribute('aria-pressed',String(dark))
+  root.lang=lang
+  language.textContent=lang==='en'?'中文':'EN'
+  try{localStorage.setItem('pengyue.preferences',JSON.stringify({dark,lang}))}catch{}
+}
+let prefs={}
+try{prefs=JSON.parse(localStorage.getItem('pengyue.preferences'))||{}}catch{}
+apply(prefs.dark??matchMedia('(prefers-color-scheme: dark)').matches,prefs.lang||'en')
+theme.onclick=()=>apply(!root.classList.contains('dark'),root.lang)
+language.onclick=()=>apply(root.classList.contains('dark'),root.lang==='en'?'zh':'en')
+</script>
+</body>
+</html>
