@@ -11,6 +11,6 @@ Sun Yat-sen University · Robot Learning
 
 ## Website
 
-Open `index.html` directly or serve the repository root with GitHub Pages.
+Visit [Pengyue Wang’s homepage](https://lemonhdl.github.io/). This repository keeps the previous address working. Edit the [main website repository](https://github.com/lemonhdl/lemonhdl.github.io) to update the site.
 The layout takes inspiration from [Haoran Liao’s homepage](https://liaohr9.github.io/).
 The [DynamicManip overview](https://liaohr9.github.io/_astro/dynamicmanip.B9ehhC-Y_Z1GTwfG.webp) is the same figure used on [Haoran Liao’s homepage](https://liaohr9.github.io/). The CycleManip image comes from the [project repository](https://github.com/iSEE-Laboratory/CycleManip/blob/main/assets/fig.png).
